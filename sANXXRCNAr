@@ -1,0 +1,21 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+print(f"The random number is: {random_number}")
+
+random_list = [random.randint(1, 100) for _ in range(10)]
+print(f"The random list is: {random_list}")
+
+random_dict = {f"key_{i}": random.randint(1, 100) for i in range(5)}
+print(f"The random dictionary is: {random_dict}")
+
+random_string = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=10))
+print(f"The random string is: {random_string}")
+
+random_boolean = random.choice([True, False])
+print(f"The random boolean is: {random_boolean}")
+```
